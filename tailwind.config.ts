@@ -10,7 +10,7 @@ const config: Config = {
     extend: {
       colors: {
         background: "#0a0a0a",
-        foreground: "#zinc-100",
+        foreground: "#f4f4f5",
       },
     },
   },

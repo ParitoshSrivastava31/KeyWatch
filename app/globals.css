@@ -4,7 +4,7 @@
 
 :root {
   --background: #0a0a0a;
-  --foreground: #zinc-100;
+  --foreground: #f4f4f5;
 }
 
 * {
@@ -15,5 +15,5 @@
 
 body {
   background: var(--background);
-  color: #zinc-100;
+  color: var(--foreground);
 }
