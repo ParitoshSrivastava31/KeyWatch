@@ -145,7 +145,7 @@ KeyWatch is designed for zero-maintenance deployment on **Vercel** with zero ong
 KeyWatch/
 ├── app/
 │   ├── (auth)/                # Authentication routes (login, signup)
-│   ├── (dashboard)/           # Protected dashboard application
+│   ├── dashboard/             # Protected dashboard application
 │   │   ├── alerts/            # Keyword alerts feed & manager
 │   │   ├── collection/        # Keyboard inventory & valuation
 │   │   ├── settings/          # Account settings & subscription
