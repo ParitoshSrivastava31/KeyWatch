@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --background: #0a0a0a;
-  --foreground: #f4f4f5;
+  --background: #FAF9F5;
+  --foreground: #181816;
 }
 
 * {
@@ -13,7 +13,65 @@
   margin: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Subtle warm graph grid reminiscent of industrial keyboard design schematics */
+.bg-tactile-grid {
+  background-size: 28px 28px;
+  background-image: 
+    linear-gradient(to right, rgba(24, 24, 22, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 24, 22, 0.04) 1px, transparent 1px);
+}
+
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(24, 24, 22, 0.09) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Tactile keycap surface helper */
+.keycap-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E5DA;
+  box-shadow: 0 2px 0 #E2DEC5, 0 6px 20px -4px rgba(24, 24, 22, 0.04);
+}
+
+/* Subtle warm anodized header blur */
+.header-glass {
+  background: rgba(250, 249, 245, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(226, 222, 197, 0.8);
+}
+
+/* Monospace technical label styling */
+.tag-mono {
+  font-family: var(--font-mono), monospace;
+  letter-spacing: -0.02em;
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F2EB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8D4C7;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B3A3;
 }
